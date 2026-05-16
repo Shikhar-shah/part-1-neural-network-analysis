@@ -1,0 +1,5 @@
+Config,Architecture,Activation,Learning Rate,Epochs,Batch Size,Train Acc,Test Acc,Train Loss,Test Loss,ROC-AUC
+Config A,"[64, 32]",relu,0.001,50,32,99.25,98.25,0.0462,0.0769,0.8418
+Config B,"[128, 64, 32]",relu,0.001,50,32,98.0,95.5,0.0665,0.1266,0.8333
+Config C,"[64, 32]",tanh,0.0005,80,16,97.37,96.25,0.0953,0.1239,0.8849
+Config D,"[64, 32]",relu,0.01,50,32,97.81,95.5,0.0793,0.1908,0.8435
